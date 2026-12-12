@@ -1,0 +1,28 @@
+{
+  "_comment": "Optional BYOK MCP servers for MyDev Deploy (OAuth 2.1 / PAT). Core Stage 5 workflow is 100% Zero-MCP. Copy desired blocks into ~/.gemini/config/mcp_config.json or your Claude Code MCP config.",
+  "mcpServers": {
+    "mydev-vercel": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.vercel.com"]
+    },
+    "mydev-cloudflare": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://docs.mcp.cloudflare.com/sse"]
+    },
+    "mydev-supabase": {
+      "command": "npx",
+      "args": ["-y", "@supabase/mcp-server-supabase@latest", "--access-token", "YOUR_SUPABASE_PAT_HERE"]
+    },
+    "mydev-sentry": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.sentry.dev/sse"]
+    },
+    "mydev-github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "YOUR_GITHUB_PAT_HERE"
+      }
+    }
+  }
+}

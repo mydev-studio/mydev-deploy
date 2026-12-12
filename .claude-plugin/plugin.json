@@ -1,0 +1,24 @@
+{
+  "name": "mydev-deploy",
+  "description": "Stage 5 of MyDev Studio: Zero-Ops CI/CD, PaaS/Container/SemVer Shipper, Safe DB Migration Release, Env & Secrets Hygiene, Pre-Launch Observability, Human Production Gate, and Post-Deploy Smoke Tests + Instant Rollback.",
+  "version": "1.0.0",
+  "author": {
+    "name": "MyDev Studio",
+    "url": "https://github.com/mydev-studio"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mydev-studio",
+    "solo-developer",
+    "deployment",
+    "ci-cd",
+    "github-actions",
+    "zero-ops",
+    "paas",
+    "rollback",
+    "smoke-tests",
+    "database-migrations"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/"
+}

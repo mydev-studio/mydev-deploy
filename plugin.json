@@ -1,0 +1,20 @@
+{
+  "name": "mydev-deploy",
+  "displayName": "MyDev Deploy",
+  "version": "1.0.0",
+  "description": "Stage 5 of MyDev Studio: Zero-Ops CI/CD Pipeline, PaaS/Container/SemVer Shipping, Safe Expand-and-Contract DB Migrations, Env & Secrets Hygiene, Pre-Launch Observability (/health, Sentry, Uptime), Human Production Launch Gate, and Post-Deploy Smoke Tests + Instant Rollback — saving release evidence to docs/05-deploy/<slug>/.",
+  "author": {
+    "name": "MyDev Studio",
+    "url": "https://github.com/mydev-studio"
+  },
+  "homepage": "https://github.com/mydev-studio/mydev-deploy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mydev-studio/mydev-deploy.git"
+  },
+  "suggestedPrompts": [
+    "Lanjutkan dari docs/04-test/<slug>/ untuk menyiapkan CI/CD GitHub Actions ramping, konfigurasi PaaS/Docker, audit migrasi DB & secrets, dan rilis produksi dengan smoke test + rollback runbook di docs/05-deploy/<slug>/",
+    "Audit seluruh migrasi database baru terhadap pola destruktif (DROP/RENAME) dan periksa .env.example agar 0 secret bocor sebelum deploy",
+    "Jalankan post-deploy production smoke tests, verifikasi health endpoint, dan buat RELEASE_REPORT.md + HANDOFF.md ke Stage 6 (mydev-ops)"
+  ]
+}
