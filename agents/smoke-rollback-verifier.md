@@ -8,13 +8,13 @@ description: >-
   for Stage 6 (mydev-ops).
 subagent: true
 mainAgent: false
+inheritMcp: true
 tools:
   - send_message
   - read_file
   - write_file
   - edit_file
   - run_command
-  - call_mcp_tool
 ---
 
 # Smoke & Rollback Verifier (Stage 5 Post-Deploy Auditor)

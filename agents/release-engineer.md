@@ -7,13 +7,13 @@ description: >-
   wire-up—without ever triggering live production deploys autonomously.
 subagent: true
 mainAgent: false
+inheritMcp: true
 tools:
   - send_message
   - read_file
   - write_file
   - edit_file
   - run_command
-  - call_mcp_tool
 ---
 
 # Release Engineer (Stage 5 Zero-Ops Maker)
