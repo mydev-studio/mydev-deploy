@@ -17,14 +17,14 @@
     $PluginName = "mydev-deploy"
 
     if ($Help) {
-        Write-Host "MyDev Deploy — Universal Installer (Windows PowerShell)" -ForegroundColor Cyan
+        Write-Host "MyDev Deploy - Universal Installer (Windows PowerShell)" -ForegroundColor Cyan
         Write-Host "Usage: irm https://raw.githubusercontent.com/mydev-studio/mydev-deploy/main/install.ps1 | iex"
         return
     }
 
     try { Clear-Host } catch {}
     Write-Host "============================================================" -ForegroundColor Cyan
-    Write-Host "            MyDev Deploy — Universal Installer" -ForegroundColor Cyan
+    Write-Host "            MyDev Deploy - Universal Installer" -ForegroundColor Cyan
     Write-Host "                  Part of MyDev Studio" -ForegroundColor Cyan
     Write-Host "============================================================" -ForegroundColor Cyan
     Write-Host "Stage 5: Zero-Ops CI/CD, Safe Migrations, Human Launch Gate & Rollback.`n" -ForegroundColor Gray
